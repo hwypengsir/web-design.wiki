@@ -7,9 +7,13 @@ application选择 webstorm
 默认已经安装好 tab键调   
 
 4.vim   
-ideavim 可以使用vim   ctrl+alt+v  开启vim模式      
+插件选择ideavim 
+可以使用vim   ctrl+alt+v  开启vim模式        
 
-5.
+5.设置浏览器   
+File——Settings--tools--web browser   
+
+
 https://blog.csdn.net/bitboss/article/details/53954046  
 https://blog.csdn.net/fd214333890/article/details/39401677 
 
