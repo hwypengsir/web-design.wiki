@@ -1,0 +1,1 @@
+https://askubuntu.com/questions/814/how-to-run-scripts-on-start-up
