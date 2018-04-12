@@ -2,6 +2,9 @@ Welcome to the web-design wiki!
 https://github.com/rg3/youtube-dl/blob/master/youtube_dl/extractor/cspan.py     
 https://video-download.co/site/CSpan  
 http://www.studentcam.org/cspan_downloads.htm    
-https://blog.csdn.net/vincent95/article/details/78451905
-Vim 插件：UltiSnips 让 Vim 飞起来 
-https://ruby-china.org/topics/25023
+https://blog.csdn.net/vincent95/article/details/78451905   
+Vim 插件：UltiSnips 让 Vim 飞起来    
+https://ruby-china.org/topics/25023  
+UltiSnips,Vim的代码片段工具，它只是一个引擎，它需要和vim-snippets搭配使用，配置如下   
+let g:UltiSnipsUsePythonVersion = 2
+
