@@ -7,5 +7,6 @@ Vim 插件：UltiSnips 让 Vim 飞起来
 https://ruby-china.org/topics/25023  
 UltiSnips,Vim的代码片段工具，它只是一个引擎，它需要和vim-snippets搭配使用，配置如下   
 let g:UltiSnipsUsePythonVersion = 2
-http://vimzijun.net
+http://vimzijun.net    
+Linux Vim代码格式化/美化插件vim-autoformat安装 
 
