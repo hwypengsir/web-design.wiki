@@ -11,5 +11,5 @@ http://vimzijun.net
 Linux Vim代码格式化/美化插件vim-autoformat安装     
 http://aiezu.com/article/linux_vim_plugin_autoformat_install.html    
 Vim整合AStyle进行代码美化    
-https://blog.csdn.net/mergerly/article/details/50503884
-
+https://blog.csdn.net/mergerly/article/details/50503884     
+https://github.com/scrooloose/nerdcommenter/blob/master/doc/NERD_commenter.txt
