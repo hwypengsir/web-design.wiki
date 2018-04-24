@@ -10,3 +10,5 @@ http://www.freebuf.com/articles/web/35930.html
 第八讲.Metasploit SMB登陆验证
 第九讲.Metasploit VNC身份识别
 第十讲.Metasploit WMAP Web扫描
+
+http://edu.51cto.com/course/3317.html
