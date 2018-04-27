@@ -7,3 +7,4 @@ http://www.jb51.net/web/21806.html
 ../../ 代表上两级目录 
 /.. 代表下级目录 
 /../.. 代表下两级目录
+http://www.jb51.net/web/17522.html
