@@ -9,4 +9,5 @@ sublime text 3 github
 https://www.cnblogs.com/BobGo/p/5998339.html    
 https://segmentfault.com/a/1190000004169261     
 https://blog.csdn.net/weixin_39768635/article/details/77824329   
-https://blog.csdn.net/zhezhebie/article/details/58152184
+https://blog.csdn.net/zhezhebie/article/details/58152184    
+Sublime Text一个小插件——SideBarEnhancements
