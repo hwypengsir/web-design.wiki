@@ -6,4 +6,5 @@ ctrl+tab  window中的sublime text 3 可以展开  emmetoneline
 Ctrl+？就给我需要的地方注释了。
 https://blog.csdn.net/zyw_122/article/details/79286051    
 sublime text 3 github   
-https://www.cnblogs.com/BobGo/p/5998339.html
+https://www.cnblogs.com/BobGo/p/5998339.html    
+https://segmentfault.com/a/1190000004169261
