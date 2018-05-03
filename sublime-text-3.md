@@ -10,4 +10,5 @@ https://www.cnblogs.com/BobGo/p/5998339.html
 https://segmentfault.com/a/1190000004169261     
 https://blog.csdn.net/weixin_39768635/article/details/77824329   
 https://blog.csdn.net/zhezhebie/article/details/58152184    
-Sublime Text一个小插件——SideBarEnhancements
+Sublime Text一个小插件——SideBarEnhancements   
+https://jingyan.baidu.com/article/25648fc19473bb9191fd00c2.html
