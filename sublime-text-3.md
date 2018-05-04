@@ -12,4 +12,5 @@ https://blog.csdn.net/weixin_39768635/article/details/77824329
 https://blog.csdn.net/zhezhebie/article/details/58152184    
 Sublime Text一个小插件——SideBarEnhancements   
 https://jingyan.baidu.com/article/25648fc19473bb9191fd00c2.html
-https://www.zhihu.com/question/23427839
+https://www.zhihu.com/question/23427839    
+如何优雅地使用Sublime Text3中大量的插件
