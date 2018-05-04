@@ -36,3 +36,5 @@ z=        : 拼写建议
 l-h:2
 t-a:c
 tac
+
+https://github.com/w0rp/ale
