@@ -1,4 +1,5 @@
 window  gvim  emmet  git  
 cd  vimfiles
 mkdir  bundle
-git clone  https://github.com/mattn/emmet-vim/
+git clone  https://github.com/mattn/emmet-vim/    
+https://blog.csdn.net/u013360850/article/details/63327977
