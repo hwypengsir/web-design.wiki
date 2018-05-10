@@ -15,3 +15,5 @@ filetype plugin indent on
 cd  "C:\Program Files\Vim\vim80\autoload"        
 wget  https://raw.githubusercontent.com/tpope/vim-pathogen/master/autoload/pathogen.vim   
 wget https://tpo.pe/pathogen.vim  两者相等   重定向  
+
+https://blog.csdn.net/eroswang/article/details/5555415/
