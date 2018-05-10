@@ -14,3 +14,5 @@ window中需要设置环境变量   C:\Program Files (x86)\Vim\vim80
 
 4. 如果更改了某个窗口的内容，vim又没有自动更新diff检查，可以使用如下命令更新：
 :diffupdate
+
+https://blog.csdn.net/clevercode/article/details/51361617
