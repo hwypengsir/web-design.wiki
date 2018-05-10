@@ -7,3 +7,7 @@ window中需要设置环境变量   C:\Program Files (x86)\Vim\vim80
 2. 如果已经打开了文件file1，再打开另一个文件file2进行比较：
 :vert diffsplit file2
 如果没有用vert命令，diffsplit则会分上下两个窗口。
+
+3. 如果已经用split方式打开了两个文件file1，file2，又想比较两文件的不同。
+分别在两个窗口里面输入命令：
+:diffthis
