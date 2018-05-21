@@ -1,5 +1,6 @@
 javascript 分号总结及详细介绍    
-http://www.jb51.net/article/93399.htm
+http://www.jb51.net/article/93399.htm    
+https://www.cnblogs.com/ZengYunChun/p/6189512.html    
 表达式   语句    
 https://www.cnblogs.com/yujihaia/p/7417484.html    
 
