@@ -1,3 +1,5 @@
+阅读  
+http://www.w3school.com.cn/js/pro_js_variables.asp     
 javascript 分号总结及详细介绍    
 http://www.jb51.net/article/93399.htm    
 https://www.cnblogs.com/ZengYunChun/p/6189512.html    
