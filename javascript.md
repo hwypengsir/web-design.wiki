@@ -1,3 +1,8 @@
+JavaScript和jQuery实战手册(原书第3版)   
+jQuery实战从入门到精通   
+软件开发视频大讲堂:jQuery从入门到精通(配光盘)  
+
+
 最好的javascript学习网站    
 http://www.jq22.com/search?seo=%E8%BD%AE%E6%92%AD
 
