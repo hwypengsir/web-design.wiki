@@ -14,7 +14,7 @@ https://www.cnblogs.com/ZengYunChun/p/6189512.html
 表达式   语句    
 https://www.cnblogs.com/yujihaia/p/7417484.html    
 
-
+http://www.jb51.net/article/113939.htm
 https://addyosmani.com/resources/essentialjsdesignpatterns/book/    
 Pro JavaScript Design Patterns: The Essentials of Object-Oriented JavaScript Programming    
 https://pan.baidu.com/share/link?shareid=1185148928&uk=3659836582    
