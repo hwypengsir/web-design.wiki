@@ -1,3 +1,4 @@
+https://javascript.info/intro
 JavaScript和jQuery实战手册(原书第3版)   
 jQuery实战从入门到精通   
 软件开发视频大讲堂:jQuery从入门到精通(配光盘)  
